@@ -1,0 +1,5 @@
+{
+  "name": "Yemen Health Indicators Dashboard",
+  "description": "An interactive dashboard to compare health indicators across different governorates in Yemen for the years 2022 and 2023. Users can visualize data using various chart types and download both charts and data tables as images.",
+  "requestFramePermissions": []
+}
